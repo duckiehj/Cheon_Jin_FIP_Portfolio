@@ -1,199 +1,101 @@
 @use "../abstracts";
 
-header {
+.site-header {
   position: sticky;
   top: 0;
   z-index: 10;
-  width: 100%;
-  padding-top: 15px;
-  padding-bottom: 15px;
-  background-color: $bg-color;
-
-  .grid-con {
-    width: 100%;
-    align-items: center;
-  }
+  background: #faf8f5;
 }
-
-#main-nav {
-  position: static;
-  display: flex;
-  justify-content: flex-end;
+.site-header > .grid-con {
   align-items: center;
+  padding-block: 12px;
 }
 
 #logo {
-  width: 120px;
+  width: 100px;
   display: block;
 }
 
 #main-nav {
   display: flex;
-  justify-content: flex-end;
   align-items: center;
+  justify-content: flex-end;
 }
 
 #menu-toggle {
   position: absolute;
   width: 1px;
   height: 1px;
-  margin: -1px;
-  padding: 0;
-  border: 0;
-  overflow: hidden;
   clip-path: inset(50%);
 }
-
 .burger-icon {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-content: center;
   cursor: pointer;
+}
+
+.burger-lines,
+.burger-lines::before,
+.burger-lines::after {
+  display: block;
+  width: 26px;
+  height: 3px;
+  background: #c3493b;
 }
 
 .burger-lines {
   position: relative;
-  display: block;
-  width: 26px;
-  height: 4px;
-  background-color: $primary-color;
-  border-radius: 20px;
-  transition: background-color 0.3s ease;
-
-  &::before,
-  &::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    width: 100%;
-    height: 3px;
-    background-color: $primary-color;
-    border-radius: 20px;
-    transition:
-      top 0.3s ease,
-      transform 0.3s ease;
-  }
-
-  &::before {
-    top: -8px;
-  }
-
-  &::after {
-    top: 8px;
-  }
 }
 
-#menu-toggle:checked + .burger-icon .burger-lines {
-  background-color: transparent;
-
-  &::before {
-    top: 0;
-    transform: rotate(45deg);
-  }
-
-  &::after {
-    top: 0;
-    transform: rotate(-45deg);
-  }
+.burger-lines::before,
+.burger-lines::after {
+  content: "";
+  position: absolute;
 }
 
-#menu-toggle:focus-visible + .burger-icon {
-  outline: 2px solid $primary-color;
-  outline-offset: 4px;
+.burger-lines::before {
+  top: -8px;
+}
+
+.burger-lines::after {
+  top: 8px;
+}
+
+#menu-toggle:focus-visible + label {
+  outline: 2px solid #c3493b;
+}
+
+#menu-toggle:checked + label .burger-lines {
+  background: transparent;
+}
+
+#menu-toggle:checked + label .burger-lines::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+
+#menu-toggle:checked + label .burger-lines::after {
+  top: 0;
+  transform: rotate(-45deg);
 }
 
 #burger-menu {
+  display: none;
   position: absolute;
-  top: 100%;
-  left: 0;
-  right: 0;
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  max-width: none;
+  inset: 100% 0 auto;
   margin: 0;
-  padding: 0 20px;
+  padding: 12px 24px;
   list-style: none;
-  background-color: $bg-color;
-  font-family: $primary-font;
-  font-size: 16px;
-  text-align: left;
-  max-height: 0;
-  overflow: hidden;
-  visibility: hidden;
-  transition:
-    max-height 0.3s ease,
-    padding 0.3s ease,
-    visibility 0s linear 0.3s;
-
-  li a {
-    display: inline-block;
-    padding: 12px 0;
-    position: relative;
-    text-decoration: none;
-    font-weight: 700;
-    color: $primary-color;
-    transition: color 0.3s ease;
-
-    &::after {
-      content: "";
-      position: absolute;
-      width: 0;
-      height: 2px;
-      bottom: 0;
-      left: 50%;
-      background-color: $accent-color;
-      border-radius: 8px;
-      transform: translateX(-50%);
-      transition: width 0.3s ease;
-    }
-
-    &:hover,
-    &:focus-visible {
-      color: $accent-color;
-    }
-
-    &:hover::after,
-    &:focus-visible::after {
-      width: 100%;
-      animation: pulse11 1s;
-      box-shadow: 0 0 0 1em transparent;
-    }
-  }
+  text-align: right;
+  background: #faf8f5;
+  max-height: 75vh;
+  overflow: auto;
 }
 
 #menu-toggle:checked ~ #burger-menu {
-  max-height: 350px;
-  padding: 12px 20px 18px;
-  visibility: visible;
-  transition:
-    max-height 0.3s ease,
-    padding 0.3s ease,
-    visibility 0s;
-}
-
-.nav-icons-mini {
-  display: flex;
-  justify-content: center;
-  gap: 16px;
-  align-items: center;
-  padding: 12px 0;
-
-  a {
-    display: block;
-  }
-
-  img {
-    display: block;
-    width: 24px;
-    height: 24px;
-  }
-}
-
-.nav-qrcode {
-  display: none;
+  display: block;
 }
 
 @media screen and (min-width: 768px) {
@@ -204,31 +106,22 @@ header {
 
   #burger-menu,
   #menu-toggle:checked ~ #burger-menu {
-    position: static;
     display: flex;
-    flex-direction: row;
-    align-items: center;
-    width: auto;
-    max-width: 100%;
-    max-height: none;
-    margin: 0;
+    position: static;
+    gap: clamp(10px, 1.6vw, 24px);
     padding: 0;
-    gap: 25px;
+    align-items: center;
+    white-space: nowrap;
+    font-size: 0.875rem;
     overflow: visible;
-    visibility: visible;
-    background-color: transparent;
-    border: none;
-    font-size: 16px;
-    transition: none;
   }
 
-  #burger-menu li a {
-    padding: 6px 0;
-    white-space: nowrap;
+  .nav-qrcode {
+    display: block;
   }
 
   .nav-qrcode img {
-    width: 44px;
-    height: 44px;
+    display: block;
+    width: 40px;
   }
 }
