@@ -313,3 +313,69 @@ $peel-size: 58px;
     right: 1%;
   }
 }
+
+#portfolio {
+  padding-block: clamp(68px, 8vw, 112px);
+  background: white;
+  align-items: start;
+  scroll-margin-top: 72px;
+}
+.portfolio-title {
+  position: relative;
+  width: fit-content;
+  margin-bottom: 12px;
+  font:
+    500 clamp(38px, 8vw, 102px)/1 "Montserrat",
+    sans-serif;
+  letter-spacing: -0.045em;
+  color: #fa705e;
+}
+.portfolio-flowers {
+  position: absolute;
+  right: -0.55em;
+  bottom: 0.84em;
+  display: flex;
+  align-items: flex-end;
+}
+.portfolio-flowers img:first-child {
+  width: 0.72em;
+}
+.portfolio-flowers img:last-child {
+  width: 0.43em;
+  margin: 0 0 -0.13em -0.04em;
+}
+.portfolio-thumb {
+  aspect-ratio: 16 / 9;
+  background: #ded8d5;
+}
+.portfolio-card h3 {
+  margin-block: 8px 4px;
+  font-size: clamp(20px, 2vw, 30px);
+  font-weight: 500;
+}
+.portfolio-card p {
+  max-width: 42ch;
+  line-height: 1.5;
+}
+.portfolio-card + .portfolio-card {
+  margin-top: 36px;
+}
+
+@media (min-width: 768px) {
+  #portfolio {
+    padding-bottom: 136px;
+  }
+
+  #portfolio .portfolio-card {
+    margin-top: 0;
+  }
+
+  .right-column {
+    position: relative;
+    top: 48px;
+  }
+
+  #portfolio .second-row {
+    margin-top: 80px;
+  }
+}
