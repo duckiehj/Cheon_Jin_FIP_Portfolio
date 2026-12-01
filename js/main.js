@@ -81,4 +81,14 @@
   start.addEventListener("click", playIntro);
   skip.addEventListener("click", () => showReel(true));
 
+  // Contact Me section
+  const form = document.querySelector(".contact-form");
+  if (!form) return;
+
+  function pauseContactSubmit(event) {
+    event.preventDefault();
+  }
+
+  form.addEventListener("submit", pauseContactSubmit);
+  form.querySelector(".contact-send").disabled = false;
 })();
