@@ -1,1 +1,170 @@
 @use "../abstracts";
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #faf8f5;
+}
+.site-header > .grid-con {
+  align-items: center;
+  padding-block: 12px;
+}
+
+#logo {
+  width: 100px;
+  display: block;
+}
+
+#main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+#menu-toggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+}
+.burger-icon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-content: center;
+  cursor: pointer;
+}
+
+.burger-lines,
+.burger-lines::before,
+.burger-lines::after {
+  display: block;
+  width: 26px;
+  height: 3px;
+  background: #c3493b;
+}
+
+.burger-lines {
+  position: relative;
+}
+
+.burger-lines::before,
+.burger-lines::after {
+  content: "";
+  position: absolute;
+}
+
+.burger-lines::before {
+  top: -8px;
+}
+
+.burger-lines::after {
+  top: 8px;
+}
+
+#menu-toggle:focus-visible + label {
+  outline: 2px solid #c3493b;
+}
+
+#menu-toggle:checked + label .burger-lines {
+  background: transparent;
+}
+
+#menu-toggle:checked + label .burger-lines::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+
+#menu-toggle:checked + label .burger-lines::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+
+#burger-menu {
+  display: none;
+  position: absolute;
+  inset: 100% 0 auto;
+  margin: 0;
+  padding: 12px 24px;
+  list-style: none;
+  text-align: right;
+  background: #faf8f5;
+  background-image:
+    url("../images/logo_flower_g.svg"), url("../images/logo_flower_c.svg"),
+    url("../images/logo_flower_y.svg");
+  background-repeat: no-repeat;
+  background-size: 56px, 30px, 38px;
+  background-position:
+    8% 30%,
+    22% 58%,
+    6% 80%;
+  max-height: 75vh;
+  overflow: auto;
+}
+
+#menu-toggle:checked ~ #burger-menu {
+  display: block;
+}
+
+#burger-menu a {
+  display: inline-block;
+  padding: 10px 0;
+  color: #c3493b;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+#burger-menu a:hover,
+#burger-menu a:focus-visible {
+  text-decoration: underline;
+}
+.nav-icons-mini {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 14px;
+}
+
+.nav-icons-mini img {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.nav-qrcode {
+  display: none;
+}
+
+main .scroll-section {
+  scroll-margin-top: 96px;
+}
+
+@media screen and (min-width: 768px) {
+  #menu-toggle,
+  .burger-icon {
+    display: none;
+  }
+
+  #burger-menu,
+  #menu-toggle:checked ~ #burger-menu {
+    display: flex;
+    position: static;
+    background-image: none;
+    gap: clamp(10px, 1.6vw, 24px);
+    padding: 0;
+    align-items: center;
+    white-space: nowrap;
+    font-size: 0.875rem;
+    overflow: visible;
+  }
+
+  .nav-qrcode {
+    display: block;
+  }
+
+  .nav-qrcode img {
+    display: block;
+    width: 40px;
+  }
+}
