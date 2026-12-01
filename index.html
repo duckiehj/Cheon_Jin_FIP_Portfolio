@@ -18,52 +18,53 @@
   <body>
     <h1 class="visually-hidden">Hee Jin Cheon Portfolio</h1>
 
-    <div id="mobile-outline" class="top-section box">
-      <header class="grid-con center-grid-con">
-        <div class="col-span-2 m-col-span-3 l-col-span-2" id="logo-con">
-          <a href="index.html">
-            <img
-              src="images/logo_main_coral.svg"
-              id="logo"
-              alt="Hee Jin Cheon Logo with flower"
-            />
-          </a>
+      <header class="site-header">
+        <div class="grid-con center-grid-con"> 
+            <div class="col-span-2 m-col-span-3 l-col-span-2"   id="logo-con">
+              <a href="index.html">
+                <img
+                  src="images/logo_main_coral.svg"
+                  id="logo"
+                  alt="Hee Jin Cheon Logo with flower"
+                />
+              </a>
+            </div>
+
+            <nav
+              id="main-nav"
+              class="col-span-2 m-col-start-4 m-col-end-13 l-col-start-5 l-col-end-13"
+            >
+              <h2 class="visually-hidden">Main Navigation</h2>
+              <input
+                type="checkbox"
+                id="menu-toggle"
+                aria-label="Navigation menu"
+              />
+              <label for="menu-toggle" class="burger-icon">
+                <span class="burger-lines"></span>
+              </label>
+
+              <ul id="burger-menu">
+                <li><a href="#hero-section">HOME</a></li>
+                <li><a href="#portfolio">PORTFOLIO</a></li>
+                <li><a href="#about">ABOUT ME</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+
+                <li class="nav-icons-mini">
+                  <a href="#"
+                    ><img src="images/icon-instagram.svg" alt="Instagram"
+                  /></a>
+                  <a href="#"><img src="images/icon-linkedin.svg" alt="Linkedin" /></a>
+                  <a href="#"><img src="images/icon-github.svg" alt="GitHub" /></a>
+                </li>
+
+                <li class="nav-qrcode">
+                  <img src="images/icon_login.svg" alt="QR code" />
+                </li>
+              </ul>
+            </nav>
         </div>
-
-        <nav
-          id="main-nav"
-          class="col-span-2 m-col-start-4 m-col-end-13 l-col-start-5 l-col-end-13"
-        >
-          <h2 class="visually-hidden">Main Navigation</h2>
-          <input
-            type="checkbox"
-            id="menu-toggle"
-            aria-label="Navigation menu"
-          />
-          <label for="menu-toggle" class="burger-icon">
-            <span class="burger-lines"></span>
-          </label>
-
-          <ul id="burger-menu">
-            <li><a href="#hero-section">HOME</a></li>
-            <li><a href="#portfolio">PORTFOLIOS</a></li>
-            <li><a href="#about">ABOUT ME</a></li>
-            <li><a href="#contact">CONTACT</a></li>
-
-            <li class="nav-icons-mini">
-              <a href="#"
-                ><img src="images/icon_login.svg" alt="Instagram"
-              /></a>
-              <a href="#"><img src="images/icon_login.svg" alt="Linkedin" /></a>
-              <a href="#"><img src="images/icon_login.svg" alt="GitHub" /></a>
-            </li>
-
-            <li class="nav-qrcode">
-              <img src="images/icon_login.svg" alt="QR code" />
-            </li>
-          </ul>
-        </nav>
-      </header>
+        </header>
 
       <section id="hero-section" class="grid-con center-grid-con box">
         <h2 class="visually-hidden">Portfolio Site Hero Section</h2>
