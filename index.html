@@ -18,76 +18,168 @@
   <body>
     <h1 class="visually-hidden">Hee Jin Cheon Portfolio</h1>
 
-      <header class="site-header">
-        <div class="grid-con center-grid-con"> 
-            <div class="col-span-2 m-col-span-3 l-col-span-2"   id="logo-con">
-              <a href="index.html">
-                <img
-                  src="images/logo_main_coral.svg"
-                  id="logo"
-                  alt="Hee Jin Cheon Logo with flower"
-                />
-              </a>
-            </div>
-
-            <nav
-              id="main-nav"
-              class="col-span-2 m-col-start-4 m-col-end-13 l-col-start-5 l-col-end-13"
-            >
-              <h2 class="visually-hidden">Main Navigation</h2>
-              <input
-                type="checkbox"
-                id="menu-toggle"
-                aria-label="Navigation menu"
-              />
-              <label for="menu-toggle" class="burger-icon">
-                <span class="burger-lines"></span>
-              </label>
-
-              <ul id="burger-menu">
-                <li><a href="#hero-section">HOME</a></li>
-                <li><a href="#portfolio">PORTFOLIO</a></li>
-                <li><a href="#about">ABOUT ME</a></li>
-                <li><a href="#contact">CONTACT</a></li>
-
-                <li class="nav-icons-mini">
-                  <a href="#"
-                    ><img src="images/icon-instagram.svg" alt="Instagram"
-                  /></a>
-                  <a href="#"><img src="images/icon-linkedin.svg" alt="Linkedin" /></a>
-                  <a href="#"><img src="images/icon-github.svg" alt="GitHub" /></a>
-                </li>
-
-                <li class="nav-qrcode">
-                  <img src="images/icon_login.svg" alt="QR code" />
-                </li>
-              </ul>
-            </nav>
+    <header class="site-header">
+      <div class="grid-con center-grid-con">
+        <div class="col-span-2 m-col-span-3 l-col-span-2" id="logo-con">
+          <a href="index.html">
+            <img
+              src="images/logo_main_coral.svg"
+              id="logo"
+              alt="Hee Jin Cheon Logo with flower"
+            />
+          </a>
         </div>
-        </header>
 
-      <section id="hero-section" class="grid-con center-grid-con box">
-        <h2 class="visually-hidden">Portfolio Site Hero Section</h2>
-        <div class="col-span-full m-col-start-4 m-col-end-10" id="hero">
-          <section id="player-container" class="col-span-2">
-            <video
-              id="player1"
-              controls
-              preload="metadata"
-              poster="images/placeholder.png"
-            >
-              <source src="video/video.mp4" type="video/mp4" />
-              <source src="video/video.webm" type="video/webm" />
-              <p>Your browser does not support HTML5 Video.</p>
-            </video>
-          </section>
-        </div>
-      </section>
-    </div>
+        <nav
+          id="main-nav"
+          class="col-span-2 m-col-start-4 m-col-end-13 l-col-start-5 l-col-end-13"
+        >
+          <h2 class="visually-hidden">Main Navigation</h2>
+          <input
+            type="checkbox"
+            id="menu-toggle"
+            aria-label="Navigation menu"
+          />
+          <label for="menu-toggle" class="burger-icon">
+            <span class="burger-lines"></span>
+          </label>
+
+          <ul id="burger-menu">
+            <li><a href="#hero-section">HOME</a></li>
+            <li><a href="#portfolio">PORTFOLIO</a></li>
+            <li><a href="#about">ABOUT ME</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+
+            <li class="nav-icons-mini">
+              <a href="#"
+                ><img src="images/icon-instagram.svg" alt="Instagram"
+              /></a>
+              <a href="#"
+                ><img src="images/icon-linkedin.svg" alt="Linkedin"
+              /></a>
+              <a href="#"><img src="images/icon-github.svg" alt="GitHub" /></a>
+            </li>
+
+            <li class="nav-qrcode">
+              <img src="images/icon_login.svg" alt="QR code" />
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
     <main>
-      <section class="grid-con center-grid-con" id="portfolio">
-        <h2 class="col-span-full">PORTFOLIOS</h2>
+      <section
+        class="scroll-section"
+        id="hero-section"
+        aria-label="Introduction and demo reel"
+      >
+        <h2 class="visually-hidden">Portfolio Site Hero Section</h2>
+        <div id="hero">
+          <div class="hero-flowers" aria-hidden="true">
+            <img
+              class="flower-left-back"
+              src="images/logo_flower_o.svg"
+              alt=""
+            />
+            <img
+              class="flower-left-sage"
+              src="images/logo_flower_g.svg"
+              alt=""
+            />
+            <img
+              class="flower-left-yellow"
+              src="images/logo_flower_y.svg"
+              alt=""
+            />
+            <img
+              class="flower-right-sage"
+              src="images/logo_flower_g.svg"
+              alt=""
+            />
+            <img
+              class="flower-right-coral"
+              src="images/logo_flower_c.svg"
+              alt=""
+            />
+            <img
+              class="flower-edge-sage"
+              src="images/logo_flower_g.svg"
+              alt=""
+            />
+            <img
+              class="flower-edge-coral"
+              src="images/logo_flower_c.svg"
+              alt=""
+            />
+            <img
+              class="flower-corner-left"
+              src="images/logo_flower_c.svg"
+              alt=""
+            />
+            <img
+              class="flower-corner-right"
+              src="images/logo_flower_o.svg"
+              alt=""
+            />
+          </div>
+
+          <div class="name-stack">
+            <div class="card-frame name-card hidden">
+              <p>
+                <span class="card-greeting">Hello,</span>
+                <span>my name is</span>
+              </p>
+              <div class="card-copy">
+                <p class="card-name">Hee Jin Cheon</p>
+                <p class="card-role">interactive Media Designer</p>
+              </div>
+              <button
+                class="card-start"
+                type="button"
+                aria-label="Play Hee Jin Cheon's introduction"
+              ></button>
+            </div>
+            <div class="card-frame name-card hidden">
+              <p>
+                <span class="card-greeting">Hello,</span> <span>I am a</span>
+              </p>
+              <div class="card-copy">
+                <p class="card-name">Trend &amp; Content Strategist</p>
+              </div>
+            </div>
+            <div class="card-frame name-card hidden">
+              <p>
+                <span class="card-greeting">Hello,</span> <span>I am a</span>
+              </p>
+              <div class="card-copy">
+                <p class="card-name">Fashion Designer</p>
+              </div>
+            </div>
+
+            <div id="player-container" class="card-frame">
+              <video
+                id="player1"
+                controls
+                playsinline
+                preload="metadata"
+                poster="images/placeholder.png"
+              >
+                <source src="video/video.mp4" type="video/mp4" />
+                <p>Your browser does not support HTML5 Video.</p>
+              </video>
+            </div>
+          </div>
+          <div class="intro-actions hidden">
+            <button type="button" id="skip-intro">
+              Watch Reel <span aria-hidden="true">&#9654;</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="scroll-section grid-con center-grid-con" id="portfolio">
+        <h2 class="portfolio-title col-span-full">PORTFOLIO</h2>
 
         <section class="col-span-full m-col-span-6 image-placeholder">
           <h3>Portfolio #1</h3>
