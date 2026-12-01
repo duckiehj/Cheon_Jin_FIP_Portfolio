@@ -1,6 +1,5 @@
 (() => {
   // Burger menu section
-
   const menu = document.querySelector("#menu-toggle");
   const links = document.querySelectorAll("#burger-menu a");
 
@@ -11,8 +10,6 @@
   for (const link of links) {
     link.addEventListener("click", closeMenu);
   }
-<<<<<<< Updated upstream
-=======
 
   // Hero Section
 
@@ -84,15 +81,4 @@
   start.addEventListener("click", playIntro);
   skip.addEventListener("click", () => showReel(true));
 
-  // Contact Me section
-  const form = document.querySelector(".contact-form");
-  if (!form) return;
-
-  function pauseContactSubmit(event) {
-    event.preventDefault();
-  }
-
-  form.addEventListener("submit", pauseContactSubmit);
-  form.querySelector(".contact-send").disabled = false;
->>>>>>> Stashed changes
 })();
