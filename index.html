@@ -6,7 +6,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
       rel="stylesheet"
     />
 
@@ -15,6 +15,251 @@
     <link href="css/main.css" rel="stylesheet" />
   </head>
   <body>
+<<<<<<< Updated upstream
+=======
+    <h1 class="visually-hidden">Hee Jin Cheon Portfolio</h1>
+
+    <header class="site-header">
+      <div class="grid-con center-grid-con">
+        <div class="col-span-2 m-col-span-3 l-col-span-2" id="logo-con">
+          <a href="index.html">
+            <img
+              src="images/logo_main_coral.svg"
+              id="logo"
+              alt="Hee Jin Cheon Logo with flower"
+            />
+          </a>
+        </div>
+
+        <nav
+          id="main-nav"
+          class="col-span-2 m-col-start-4 m-col-end-13 l-col-start-5 l-col-end-13"
+        >
+          <h2 class="visually-hidden">Main Navigation</h2>
+          <input
+            type="checkbox"
+            id="menu-toggle"
+            aria-label="Navigation menu"
+          />
+          <label for="menu-toggle" class="burger-icon">
+            <span class="burger-lines"></span>
+          </label>
+
+          <ul id="burger-menu">
+            <li><a href="#hero-section">HOME</a></li>
+            <li><a href="#portfolio">PORTFOLIO</a></li>
+            <li><a href="#about">ABOUT ME</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+
+            <li class="nav-icons-mini">
+              <a href="#"
+                ><img src="images/icon-instagram.svg" alt="Instagram"
+              /></a>
+              <a href="#"
+                ><img src="images/icon-linkedin.svg" alt="LinkedIn"
+              /></a>
+              <a href="#"><img src="images/icon-github.svg" alt="GitHub" /></a>
+            </li>
+
+            <li class="nav-qrcode">
+              <img src="images/icon_login.svg" alt="QR code" />
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section
+        class="scroll-section"
+        id="hero-section"
+        aria-label="Introduction and demo reel"
+      >
+        <h2 class="visually-hidden">Portfolio Site Hero Section</h2>
+        <div id="hero">
+          <div class="hero-flowers" aria-hidden="true">
+            <img
+              class="flower-left-back"
+              src="images/logo_flower_o.svg"
+              alt=""
+            />
+            <img
+              class="flower-left-sage"
+              src="images/logo_flower_g.svg"
+              alt=""
+            />
+            <img
+              class="flower-left-yellow"
+              src="images/logo_flower_y.svg"
+              alt=""
+            />
+            <img
+              class="flower-right-sage"
+              src="images/logo_flower_g.svg"
+              alt=""
+            />
+            <img
+              class="flower-right-coral"
+              src="images/logo_flower_c.svg"
+              alt=""
+            />
+            <img
+              class="flower-edge-sage"
+              src="images/logo_flower_g.svg"
+              alt=""
+            />
+            <img
+              class="flower-edge-coral"
+              src="images/logo_flower_c.svg"
+              alt=""
+            />
+            <img
+              class="flower-corner-left"
+              src="images/logo_flower_c.svg"
+              alt=""
+            />
+            <img
+              class="flower-corner-right"
+              src="images/logo_flower_o.svg"
+              alt=""
+            />
+          </div>
+
+          <div class="name-stack">
+            <div class="card-frame name-card hidden">
+              <p>
+                <span class="card-greeting">Hello,</span>
+                <span>my name is</span>
+              </p>
+              <div class="card-copy">
+                <p class="card-name">Hee Jin Cheon</p>
+                <p class="card-role">interactive Media Designer</p>
+              </div>
+              <button
+                class="card-start"
+                type="button"
+                aria-label="Play Hee Jin Cheon's introduction"
+              ></button>
+            </div>
+            <div class="card-frame name-card hidden">
+              <p>
+                <span class="card-greeting">Hello,</span> <span>I am a</span>
+              </p>
+              <div class="card-copy">
+                <p class="card-name">Trend &amp; Content Strategist</p>
+              </div>
+            </div>
+            <div class="card-frame name-card hidden">
+              <p>
+                <span class="card-greeting">Hello,</span> <span>I am a</span>
+              </p>
+              <div class="card-copy">
+                <p class="card-name">Fashion Designer</p>
+              </div>
+            </div>
+
+            <div id="player-container" class="card-frame">
+              <video
+                id="player1"
+                controls
+                playsinline
+                preload="metadata"
+                poster="images/placeholder.png"
+              >
+                <source src="video/video.mp4" type="video/mp4" />
+                <p>Your browser does not support HTML5 Video.</p>
+              </video>
+            </div>
+          </div>
+          <div class="intro-actions hidden">
+            <button type="button" id="skip-intro">
+              Watch Reel <span aria-hidden="true">&#9654;</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="scroll-section grid-con center-grid-con" id="portfolio">
+        <h2 class="portfolio-title col-span-full">
+          PORTFOLIO
+          <span class="portfolio-flowers" aria-hidden="true">
+            <img src="images/logo_flower_g.svg" alt="" />
+            <img src="images/logo_flower_o.svg" alt="" />
+          </span>
+        </h2>
+
+        <article class="portfolio-card col-span-full m-col-span-6">
+          <div class="portfolio-thumb" aria-hidden="true"></div>
+          <h3>Portfolio Project</h3>
+          <p>This is a selection from my design portfolio.</p>
+        </article>
+
+        <article class="portfolio-card right-column col-span-full m-col-span-6">
+          <div class="portfolio-thumb" aria-hidden="true"></div>
+          <h3>Portfolio Project</h3>
+          <p>This is a selection from my design portfolio.</p>
+        </article>
+
+        <article class="portfolio-card second-row col-span-full m-col-span-6">
+          <div class="portfolio-thumb" aria-hidden="true"></div>
+          <h3>Portfolio Project</h3>
+          <p>This is a selection from my design portfolio.</p>
+        </article>
+
+        <article
+          class="portfolio-card right-column second-row col-span-full m-col-span-6"
+        >
+          <div class="portfolio-thumb" aria-hidden="true"></div>
+          <h3>Portfolio Project</h3>
+          <p>This is a selection from my design portfolio.</p>
+        </article>
+      </section>
+
+      <section class="scroll-section grid-con center-grid-con box" id="about">
+        <h2 class="col-span-full">ABOUT ME</h2>
+        <div class="col-span-full image-placeholder"></div>
+      </section>
+
+      <section class="scroll-section grid-con center-grid-con" id="contact">
+        <div
+          class="card-frame contact-card col-span-full m-col-start-4 m-col-end-10"
+        >
+          <h2 id="contact-heading">Nice to Meet You ! Let’s Talk</h2>
+          <form class="contact-form">
+            <div class="contact-fields">
+              <label
+                >Last Name
+                <input type="text" name="last_name" />
+              </label>
+              <label
+                >First Name (required)
+                <input type="text" name="first_name" required />
+              </label>
+              <label
+                >Email (required)
+                <input type="email" name="email" required />
+              </label>
+              <label class="contact-message"
+                >Message (required)
+                <textarea name="message" required rows="3"></textarea>
+              </label>
+            </div>
+            <button class="contact-send" type="submit" disabled>Send</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="grid-con center-grid-con box">
+      <p class="col-span-full">
+        &copy; 2026 - Hee Jin Cheon Portfolio. All Rights Reserved.
+      </p>
+    </footer>
+
+    <script src="https://cdn.plyr.io/3.8.4/plyr.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+>>>>>>> Stashed changes
     <script src="js/main.js"></script>
   </body>
 </html>
