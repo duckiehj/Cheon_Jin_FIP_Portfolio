@@ -80,4 +80,5 @@
 
   start.addEventListener("click", playIntro);
   skip.addEventListener("click", () => showReel(true));
+
 })();
