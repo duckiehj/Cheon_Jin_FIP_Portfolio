@@ -214,18 +214,51 @@
         </article>
       </section>
 
-      <section class="grid-con center-grid-con box" id="about">
-        <h2 class="col-span-full">ABOUT ME</h2>
-        <div class="col-span-full image-placeholder"></div>
-      </section>
-
-      <div class="grid-con center-grid-con" id="contact">
-        <section
-          class="col-span-full m-col-start-4 m-col-end-10 image-placeholder"
+      <section class="scroll-section grid-con center-grid-con" id="contact">
+        <div
+          class="card-frame contact-card col-span-full m-col-start-3 m-col-end-11"
         >
-          <h2 class="col-span-full">CONTACT</h2>
-        </section>
-      </div>
+          <h2 id="contact-heading">
+            Nice to Meet You ! Let’s Talk
+            <img src="images/logo_flower_c.svg" alt="" />
+          </h2>
+          <form class="contact-form">
+            <div class="contact-fields">
+              <label
+                >Last Name
+                <input
+                  type="text"
+                  name="last_name"
+                  autocomplete="family-name"
+                />
+              </label>
+              <label
+                >First Name (required)
+                <input
+                  type="text"
+                  name="first_name"
+                  required
+                  autocomplete="given-name"
+                />
+              </label>
+              <label
+                >Email (required)
+                <input
+                  type="email"
+                  name="email"
+                  required
+                  autocomplete="email"
+                />
+              </label>
+              <label class="contact-message"
+                >Message (required)
+                <textarea name="message" required rows="3"></textarea>
+              </label>
+            </div>
+            <button class="contact-send" type="submit" disabled>Send</button>
+          </form>
+        </div>
+      </section>
     </main>
 
     <footer class="grid-con center-grid-con box">
