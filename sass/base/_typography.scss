@@ -1,12 +1,7 @@
-@use "../abstracts";
+@use "../abstracts" as *;
 
 body {
   font-family: $font-primary;
-  font-weight: 400;
-}
-
-h1,
-h2,
-h3 {
-  font-weight: 700;
+  color: $body-text-color;
+  background-color: $bg-color;
 }
