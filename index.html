@@ -178,14 +178,15 @@
         </div>
       </section>
 
-      <section class="scroll-section grid-con center-grid-con" id="portfolio">
-        <h2 class="portfolio-title col-span-full">
-          PORTFOLIO
-          <span class="portfolio-flowers" aria-hidden="true">
-            <img src="images/logo_flower_g.svg" alt="" />
-            <img src="images/logo_flower_o.svg" alt="" />
-          </span>
-        </h2>
+      <section class="scroll-section" id="portfolio">
+        <div class="grid-con center-grid-con">
+          <h2 class="portfolio-title col-span-full">
+            PORTFOLIO
+            <span class="portfolio-flowers" aria-hidden="true">
+              <img src="images/logo_flower_g.svg" alt="" />
+              <img src="images/logo_flower_o.svg" alt="" />
+            </span>
+          </h2>
 
         <article class="portfolio-card col-span-full m-col-span-6">
           <div class="portfolio-thumb" aria-hidden="true"></div>
@@ -212,12 +213,117 @@
           <h3>Portfolio Project</h3>
           <p>This is a selection from my design portfolio.</p>
         </article>
+        </div>  
       </section>
 
-      <section class="scroll-section grid-con center-grid-con box" id="about">
-        <h2 class="col-span-full">ABOUT ME</h2>
-        <div class="col-span-full image-placeholder"></div>
+      <section class="scroll-section grid-con" id="about"   aria-labelledby="about-heading">
+        <div class="about-inner col-span-full">
+          <div class="about-heading">
+            <p>My Career Journey</p>
+            <h2 class="col-span-full">ABOUT ME</h2>
+          </div>
+
+          <div class="career-journey"></div>
+          <svg class="career-stem" viewBox="0 0 700 1000" preserveAspectRatio="none" aria-hidden="true">
+              <path id="career-path"
+                    d="M 5 8 C 95 42 222 55 285 108 S 293 272 285 358 S 256 531 285 608 S 432 755 568 815 Q 691 873 700 1000"
+                    fill="none" stroke="#949d81" stroke-width="56" stroke-linecap="round" />
+            </svg>
+            <div class="career-mobile-art">
+              <svg class="career-stem-mobile" viewBox="0 9 99 1090" fill="none" aria-hidden="true">
+                <path id="career-path-mobile"
+                      d="M9.00098 9.00098C42.4291 58.6547 99.2568 211.06 59.1431 423.454C19.0294 635.847 46.6076 699.939 71.6786 773.595C96.7497 847.251 99.2568 998.301 59.1431 1099"
+                      stroke="#91AB8E" stroke-width="18" stroke-linecap="round" />
+                <g transform="translate(55.4 126.2)">
+                  <image class="career-mobile-leaf" href="images/mobile-stem-leaf/m-leaf-1.svg" x="-75" y="-31" width="81" height="66" />
+                  <image href="images/career-flower-orange.svg" x="-25" y="-25" width="50" height="50" />
+                </g>
+                <g transform="translate(63.4 398.7)">
+                  <image class="career-mobile-leaf" href="images/mobile-stem-leaf/m-leaf-2.svg" x="-6" y="-31" width="75" height="58" />
+                  <image href="images/career-flower-coral.svg" x="-25" y="-25" width="50" height="50" />
+                </g>
+                <g transform="translate(43.5 671.2)">
+                  <image class="career-mobile-leaf" href="images/mobile-stem-leaf/m-leaf-3.svg" x="-6" y="-28" width="75" height="56" />
+                  <image href="images/career-flower-yellow.svg" x="-25" y="-25" width="50" height="50" />
+                </g>
+                <g transform="translate(89.8 897.4)">
+                  <image class="career-mobile-leaf" href="images/mobile-stem-leaf/m-leaf-4.svg" x="-75" y="-27" width="81" height="67" />
+                  <image href="images/career-flower-orange.svg" x="-25" y="-25" width="50" height="50" />
+                </g>
+              </svg>
+              <p class="career-start">
+                <img src="images/career-flower-coral.svg" alt="" />
+                <span>Majored in Fashion</span>
+              </p>
+            </div>
+
+            <div class="career-step">
+              <div class="career-bloom" aria-hidden="true">
+                <img class="career-leaf" src="images/career-leaf-1.svg" alt="" />
+                <img class="career-flower" src="images/career-flower-orange.svg" alt="" />
+              </div>
+              <article class="career-card">
+                <h3>First View Korea</h3>
+                <p>Junior Fashion Trend Analyst</p>
+                <p class="career-date">2006.02–2006.10</p>
+                <p>Style Trend Analyst</p>
+              </article>
+              <p class="career-caption">Gaining Hands-on Ground Experience</p>
+            </div>
+
+            <div class="career-step career-hansoll">
+              <div class="career-bloom" aria-hidden="true">
+                <img class="career-leaf" src="images/career-leaf-2.svg" alt="" />
+                <img class="career-flower" src="images/career-flower-coral.svg" alt="" />
+              </div>
+              <article class="career-card">
+                <h3>Hansoll Textile</h3>
+                <p>Senior Designer, Design Team</p>
+                <p class="career-date">2006.02–2006.10</p>
+                <p>Style Trend Analyst</p>
+              </article>
+              <p class="career-caption">From Production Reality to Insight</p>
+            </div>
+
+            <div class="career-step">
+              <div class="career-bloom" aria-hidden="true">
+                <img class="career-leaf" src="images/career-leaf-3.svg" alt="" />
+                <img class="career-flower" src="images/career-flower-yellow.svg" alt="" />
+              </div>
+              <article class="career-card">
+                <h3>Samsung C&amp;T Fashion Group</h3>
+                <p>Senior Professional, Fashion Trend R&amp;D</p>
+                <p class="career-date">2006.02–2006.10</p>
+                <p>Style Trend Analyst</p>
+              </article>
+            </div>
+
+            <div class="career-step career-fanshawe">
+              <div class="career-bloom" aria-hidden="true">
+                <img class="career-leaf" src="images/career-leaf-4.svg" alt="" />
+                <img class="career-flower" src="images/career-flower-orange.svg" alt="" />
+              </div>
+              <p class="career-caption">Curiosity:<br />Beyond Intuition into Interaction</p>
+              <article class="career-card">
+                <h3>Interactive Media Design at Fanshawe College</h3>
+                <p>Expanding Skills for New Synergy</p>
+                <p class="career-date">2006.02–2006.10</p>
+                <p>Style Trend Analyst</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="career-resume-wrap">
+            <button class="career-resume" type="button" disabled title="Résumé PDF coming soon">
+              Download My Resume
+              <img class="resume-flower resume-flower-coral" src="images/career-flower-coral.svg" alt="" />
+              <img class="resume-flower resume-flower-yellow" src="images/career-flower-yellow.svg" alt="" />
+              <img class="resume-flower resume-flower-orange" src="images/career-flower-orange.svg" alt="" />
+            </button>
+          </div>
+        </div>
       </section>
+
 
       <section class="scroll-section grid-con center-grid-con" id="contact">
         <div
