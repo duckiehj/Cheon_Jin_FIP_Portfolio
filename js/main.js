@@ -125,49 +125,44 @@
 
   // About Me Section
   const journey = document.querySelector(".career-journey");
-  if (
-    !journey ||
-    !window.gsap ||
-    !window.ScrollTrigger ||
-    !window.DrawSVGPlugin
-  )
-    return;
 
-  gsap.registerPlugin(ScrollTrigger, DrawSVGPlugin);
-  gsap.matchMedia().add(
-    {
-      mobile: "(width < 640px)",
-      motion: "(prefers-reduced-motion: no-preference)",
-    },
-    (context) => {
-      if (!context.conditions.motion) return;
-      const mobile = context.conditions.mobile;
-      const stem = mobile ? "#career-path-mobile" : "#career-path";
-      const leaves = journey.querySelectorAll(
-        mobile ? ".career-mobile-leaf" : ".career-leaf",
-      );
-
-      const flowerStops = mobile ? [11, 36, 61, 82] : [21, 39, 56, 79];
-      const timeline = gsap.timeline({
-        scrollTrigger: {
-          trigger: journey,
-          start: "top 65%",
-          end: "bottom 65%",
-          scrub: true,
-          invalidateOnRefresh: true,
-        },
-      });
-
-      timeline.from(stem, { drawSVG: "0%", duration: 100, ease: "none" }, 0);
-      leaves.forEach((leaf, index) => {
-        timeline.from(
-          leaf,
-          { opacity: 0, duration: 5, ease: "sine.out" },
-          flowerStops[index],
+  if (journey && window.gsap && window.ScrollTrigger && window.DrawSVGPlugin) {
+    gsap.registerPlugin(ScrollTrigger, DrawSVGPlugin);
+    gsap.matchMedia().add(
+      {
+        mobile: "(width < 640px)",
+        motion: "(prefers-reduced-motion: no-preference)",
+      },
+      (context) => {
+        if (!context.conditions.motion) return;
+        const mobile = context.conditions.mobile;
+        const stem = mobile ? "#career-path-mobile" : "#career-path";
+        const leaves = journey.querySelectorAll(
+          mobile ? ".career-mobile-leaf" : ".career-leaf",
         );
-      });
-    },
-  );
+
+        const flowerStops = mobile ? [11, 36, 61, 82] : [21, 39, 56, 79];
+        const timeline = gsap.timeline({
+          scrollTrigger: {
+            trigger: journey,
+            start: "top 65%",
+            end: "bottom 65%",
+            scrub: true,
+            invalidateOnRefresh: true,
+          },
+        });
+
+        timeline.from(stem, { drawSVG: "0%", duration: 100, ease: "none" }, 0);
+        leaves.forEach((leaf, index) => {
+          timeline.from(
+            leaf,
+            { opacity: 0, duration: 5, ease: "sine.out" },
+            flowerStops[index],
+          );
+        });
+      },
+    );
+  }
 
   // Contact Me section
   const form = document.querySelector(".contact-form");

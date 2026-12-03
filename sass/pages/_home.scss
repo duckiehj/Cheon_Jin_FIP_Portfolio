@@ -28,14 +28,14 @@ $peel-size: 58px;
 
 .flower-left-back {
   width: 33%;
-  left: 5%;
+  left: -3%;
   top: 2%;
   opacity: 0.56;
 }
 
 .flower-left-sage {
   width: 14%;
-  left: 3%;
+  left: -2%;
   top: 41%;
   opacity: 0.58;
 }
@@ -49,7 +49,7 @@ $peel-size: 58px;
 
 .flower-right-sage {
   width: 17%;
-  right: 1%;
+  right: -3%;
   top: 14%;
   opacity: 0.86;
 }
@@ -258,7 +258,6 @@ $peel-size: 58px;
   pointer-events: none;
   width: $peel-size;
   height: $peel-size;
-
   border-top-left-radius: inherit;
   background: linear-gradient(135deg, #dccfc4 0%, #f6efe8 32%, #eadfd5 50%);
   filter: drop-shadow(-1px -1px 1.5px rgba(68, 41, 32, 0.18));
@@ -280,10 +279,9 @@ $peel-size: 58px;
 
 .name-card.is-folded::before {
   transform: scale(1);
-  transition-duration: 0.5s;
+  transition-duration: 500ms;
 }
-
-@media (max-width: 767px) {
+@media (min-width: 768px) {
   .name-card:first-child {
     padding: 9px;
   }
@@ -310,18 +308,25 @@ $peel-size: 58px;
 
 #portfolio {
   padding-block: clamp(68px, 8vw, 112px);
-  background: $white-color;
-  align-items: start;
+  background: #faf8f5;
   scroll-margin-top: 72px;
 }
+
+#portfolio > .grid-con {
+  align-items: start;
+}
+
 .portfolio-title {
   position: relative;
   width: fit-content;
   margin-bottom: 12px;
-  font: 500 clamp(38px, 8vw, 102px)/1 $font-primary;
+  font:
+    500 clamp(38px, 8vw, 102px)/1 "Montserrat",
+    sans-serif;
   letter-spacing: -0.045em;
-  color: $primary-color;
+  color: #fa705e;
 }
+
 .portfolio-flowers {
   position: absolute;
   right: -0.55em;
@@ -329,26 +334,61 @@ $peel-size: 58px;
   display: flex;
   align-items: flex-end;
 }
+
 .portfolio-flowers img:first-child {
   width: 0.72em;
 }
+
 .portfolio-flowers img:last-child {
   width: 0.43em;
   margin: 0 0 -0.13em -0.04em;
 }
+
+.portfolio-card {
+  display: block;
+  padding: clamp(16px, 2vw, 28px);
+  box-shadow: $card-shadow;
+  border-radius: 16px;
+  background: $white-color;
+  color: inherit;
+  text-decoration: none;
+}
+
+a.portfolio-card:hover h3,
+a.portfolio-card:focus-visible h3 {
+  color: #a44336;
+}
+
 .portfolio-thumb {
   aspect-ratio: 16 / 9;
-  background: #ded8d5;
+  border-radius: 8px;
+  background: #eee6e2;
 }
+
+.portfolio-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
 .portfolio-card h3 {
-  margin-block: 8px 4px;
+  margin-block: 16px 4px;
   font-size: clamp(20px, 2vw, 30px);
   font-weight: 500;
 }
+
 .portfolio-card p {
   max-width: 42ch;
   line-height: 1.5;
 }
+
+.project-category {
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #a44336;
+}
+
 .portfolio-card + .portfolio-card {
   margin-top: 36px;
 }

@@ -312,14 +312,14 @@ main .scroll-section {
 
 .flower-left-back {
   width: 33%;
-  left: 5%;
+  left: -3%;
   top: 2%;
   opacity: 0.56;
 }
 
 .flower-left-sage {
   width: 14%;
-  left: 3%;
+  left: -2%;
   top: 41%;
   opacity: 0.58;
 }
@@ -333,7 +333,7 @@ main .scroll-section {
 
 .flower-right-sage {
   width: 17%;
-  right: 1%;
+  right: -3%;
   top: 14%;
   opacity: 0.86;
 }
@@ -558,10 +558,10 @@ main .scroll-section {
 
 .name-card.is-folded::before {
   transform: scale(1);
-  transition-duration: 0.5s;
+  transition-duration: 500ms;
 }
 
-@media (max-width: 767px) {
+@media (min-width: 768px) {
   .name-card:first-child {
     padding: 9px;
   }
@@ -587,9 +587,12 @@ main .scroll-section {
 }
 #portfolio {
   padding-block: clamp(68px, 8vw, 112px);
-  background: #ffffff;
-  align-items: start;
+  background: #faf8f5;
   scroll-margin-top: 72px;
+}
+
+#portfolio > .grid-con {
+  align-items: start;
 }
 
 .portfolio-title {
@@ -597,9 +600,9 @@ main .scroll-section {
   width: -moz-fit-content;
   width: fit-content;
   margin-bottom: 12px;
-  font: 500 clamp(38px, 8vw, 102px)/1 "Plus Jakarta Sans", sans-serif;
+  font: 500 clamp(38px, 8vw, 102px)/1 "Montserrat", sans-serif;
   letter-spacing: -0.045em;
-  color: #f27464;
+  color: #fa705e;
 }
 
 .portfolio-flowers {
@@ -619,13 +622,35 @@ main .scroll-section {
   margin: 0 0 -0.13em -0.04em;
 }
 
+.portfolio-card {
+  display: block;
+  padding: clamp(16px, 2vw, 28px);
+  box-shadow: 0 3px 9px rgba(58, 47, 37, 0.12);
+  border-radius: 16px;
+  background: #ffffff;
+  color: inherit;
+  text-decoration: none;
+}
+
+a.portfolio-card:hover h3,
+a.portfolio-card:focus-visible h3 {
+  color: #a44336;
+}
+
 .portfolio-thumb {
   aspect-ratio: 16/9;
-  background: #ded8d5;
+  border-radius: 8px;
+  background: #eee6e2;
+}
+
+.portfolio-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
 }
 
 .portfolio-card h3 {
-  margin-block: 8px 4px;
+  margin-block: 16px 4px;
   font-size: clamp(20px, 2vw, 30px);
   font-weight: 500;
 }
@@ -633,6 +658,13 @@ main .scroll-section {
 .portfolio-card p {
   max-width: 42ch;
   line-height: 1.5;
+}
+
+.project-category {
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #a44336;
 }
 
 .portfolio-card + .portfolio-card {
