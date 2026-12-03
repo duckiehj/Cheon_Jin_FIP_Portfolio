@@ -1,10 +1,10 @@
-@use "../abstracts";
+@use "../abstracts" as *;
 
 .site-header {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: #faf8f5;
+  background: $bg-color;
 }
 .site-header > .grid-con {
   align-items: center;
@@ -42,7 +42,7 @@
   display: block;
   width: 26px;
   height: 3px;
-  background: #c3493b;
+  background: $primary-dark;
 }
 
 .burger-lines {
@@ -64,7 +64,7 @@
 }
 
 #menu-toggle:focus-visible + label {
-  outline: 2px solid #c3493b;
+  outline: 2px solid $primary-dark;
 }
 
 #menu-toggle:checked + label .burger-lines {
@@ -110,7 +110,7 @@
 #burger-menu a {
   display: inline-block;
   padding: 10px 0;
-  color: #c3493b;
+  color: $primary-dark;
   font-weight: 700;
   text-decoration: none;
 }

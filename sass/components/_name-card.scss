@@ -1,24 +1,24 @@
-@use "../abstracts";
+@use "../abstracts" as *;
 
 .card-frame {
-  background: white;
-  border: 9px solid white;
+  background: $white-color;
+  border: 9px solid $white-color;
   border-radius: 12px;
-  box-shadow: 0 3px 9px rgba(58, 47, 37, 0.12);
+  box-shadow: $card-shadow;
   overflow: hidden;
 }
 
 .name-card > p,
 .contact-card > h2 {
   border-radius: 10px 10px 0 0;
-  background-color: #be4d40;
-  color: white;
+  background-color: $primary-dark;
+  color: $white-color;
 }
 
 .name-card::after,
 .contact-card .contact-send {
   border-radius: 0 0 10px 10px;
-  background-color: #be4d40;
+  background-color: $primary-dark;
 }
 
 @media (max-width: 767px) {
