@@ -115,10 +115,37 @@
   text-decoration: none;
 }
 
-#burger-menu a:hover,
-#burger-menu a:focus-visible {
-  text-decoration: underline;
+#burger-menu .nav-link {
+  position: relative;
+  font-weight: 600;
 }
+#burger-menu .nav-link::before {
+  content: "";
+  position: absolute;
+  left: 0.36em;
+  bottom: calc(100% - 12px);
+  width: 1.25em;
+  height: 1.25em;
+  background: url("../images/nav-leaf.svg") center / contain no-repeat;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, 3px) scale(0.6);
+  transition:
+    transform 180ms ease-out,
+    opacity 180ms ease-out;
+}
+
+#burger-menu .nav-link:hover,
+#burger-menu .nav-link:focus-visible {
+  font-weight: 800;
+}
+
+#burger-menu .nav-link:hover::before,
+#burger-menu .nav-link:focus-visible::before {
+  opacity: 1;
+  transform: translate(-50%, 0) scale(1);
+}
+
 .nav-icons-mini {
   display: flex;
   justify-content: flex-end;
