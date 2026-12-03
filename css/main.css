@@ -597,7 +597,7 @@ main .scroll-section {
   width: -moz-fit-content;
   width: fit-content;
   margin-bottom: 12px;
-  font: 500 clamp(38px, 8vw, 102px)/1 "Montserrat", sans-serif;
+  font: 500 clamp(38px, 8vw, 102px)/1 "Plus Jakarta Sans", sans-serif;
   letter-spacing: -0.045em;
   color: #f27464;
 }
@@ -679,7 +679,7 @@ main .scroll-section {
 
 .about-heading h2 {
   color: #f27464;
-  font: 500 clamp(40px, 7vw, 88px)/1 "Montserrat", sans-serif;
+  font: 500 clamp(40px, 7vw, 88px)/1 "Plus Jakarta Sans", sans-serif;
   letter-spacing: -0.055em;
 }
 

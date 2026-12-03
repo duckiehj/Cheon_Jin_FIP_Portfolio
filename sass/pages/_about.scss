@@ -25,9 +25,7 @@
 
 .about-heading h2 {
   color: $primary-color;
-  font:
-    500 clamp(40px, 7vw, 88px)/1 "Montserrat",
-    sans-serif;
+  font: 500 clamp(40px, 7vw, 88px)/1 $font-primary;
   letter-spacing: -0.055em;
 }
 
@@ -153,9 +151,7 @@
 }
 
 .career-caption {
-  font:
-    600 clamp(19px, 2.6vw, 29px)/1.25 "Dancing Script",
-    cursive;
+  font: 600 clamp(19px, 2.6vw, 29px)/1.25 $font-script;
 }
 
 .career-resume-wrap {
