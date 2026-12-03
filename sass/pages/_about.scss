@@ -130,7 +130,7 @@
 .career-start span,
 .career-card {
   border-radius: 12px;
-  background: #fff;
+  background: $white-color;
   box-shadow: $card-shadow;
 }
 
@@ -150,11 +150,9 @@
 
 .career-date {
   margin-block: 7px 2px;
-  color: #66544c;
 }
 
 .career-caption {
-  color: #64473d;
   font:
     600 clamp(19px, 2.6vw, 29px)/1.25 "Dancing Script",
     cursive;
@@ -177,7 +175,7 @@
   border: 0;
   border-radius: 99px;
   background: $primary-color;
-  color: #fff;
+  color: $white-color;
   font: inherit;
   font-size: clamp(14px, 2vw, 16px);
   font-weight: 600;

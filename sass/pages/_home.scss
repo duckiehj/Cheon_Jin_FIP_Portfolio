@@ -1,9 +1,9 @@
-@use "../abstracts";
+@use "../abstracts" as *;
 
 $peel-size: 58px;
 
 #hero-section {
-  background: #faf8f5;
+  background: $bg-color;
   padding: clamp(36px, 6vw, 84px) 20px;
 }
 
@@ -175,7 +175,7 @@ $peel-size: 58px;
   min-width: 0;
   display: grid;
   align-content: center;
-  background: #171514;
+  background: #000;
 }
 
 #player-container video {
@@ -204,8 +204,8 @@ $peel-size: 58px;
     sans-serif;
   border: 0;
   border-radius: 999px;
-  background: #c3493b;
-  color: white;
+  background: $primary-dark;
+  color: $white-color;
 }
 
 #skip-intro::before {
@@ -240,7 +240,7 @@ $peel-size: 58px;
 }
 
 .card-start:focus-visible {
-  outline: 3px solid #2c2623;
+  outline: 3px solid $body-text-color;
   outline-offset: -4px;
 }
 
@@ -316,7 +316,7 @@ $peel-size: 58px;
 
 #portfolio {
   padding-block: clamp(68px, 8vw, 112px);
-  background: white;
+  background: $white-color;
   align-items: start;
   scroll-margin-top: 72px;
 }
@@ -328,7 +328,7 @@ $peel-size: 58px;
     500 clamp(38px, 8vw, 102px)/1 "Montserrat",
     sans-serif;
   letter-spacing: -0.045em;
-  color: #fa705e;
+  color: $primary-color;
 }
 .portfolio-flowers {
   position: absolute;

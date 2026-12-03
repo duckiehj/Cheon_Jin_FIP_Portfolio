@@ -1,4 +1,4 @@
-@use "../abstracts";
+@use "../abstracts" as *;
 
 #contact {
   padding-top: 48px;
@@ -31,7 +31,7 @@
 .contact-fields textarea {
   width: 100%;
   padding: 9px 16px;
-  border: 1px solid #ed695a;
+  border: 1px solid $primary-color;
   border-radius: 16px;
   background: white;
   color: inherit;
@@ -41,8 +41,7 @@
 
 .contact-fields input:focus,
 .contact-fields textarea:focus {
-  outline: 2px solid #a13f34;
-  outline-offset: 2px;
+  outline: 2px solid $primary-dark;
 }
 
 .contact-send {
@@ -50,7 +49,7 @@
   width: 100%;
   min-height: 44px;
   border: 0;
-  color: white;
+  color: $white-color;
   font: inherit;
   font-weight: 600;
 }

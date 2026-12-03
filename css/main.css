@@ -192,9 +192,77 @@ main .scroll-section {
     width: 40px;
   }
 }
+.site-footer {
+  width: calc(100% - 32px);
+  max-width: 1200px;
+  padding: 28px 24px 20px;
+  row-gap: 16px;
+  align-items: center;
+  border-radius: 24px 24px 0 0;
+  background: #2c2623;
+  color: #faf8f5;
+}
+
+.footer-logo {
+  display: block;
+  width: 96px;
+}
+
+.footer-logo img {
+  display: block;
+  width: 100%;
+}
+
+.footer-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-nav a {
+  display: block;
+  padding: 12px 0;
+  color: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.footer-nav a:hover,
+.footer-nav a:focus-visible {
+  color: #f27464;
+}
+
+.footer-copyright {
+  text-align: center;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media screen and (min-width: 768px) {
+  .site-footer {
+    width: calc(100% - 64px);
+    padding: 32px 48px 24px;
+    row-gap: 24px;
+    border-radius: 32px 32px 0 0;
+  }
+  .footer-logo {
+    width: 124px;
+  }
+  .footer-nav ul {
+    justify-content: flex-end;
+    -moz-column-gap: 28px;
+         column-gap: 28px;
+  }
+}
 .card-frame {
-  background: white;
-  border: 9px solid white;
+  background: #ffffff;
+  border: 9px solid #ffffff;
   border-radius: 12px;
   box-shadow: 0 3px 9px rgba(58, 47, 37, 0.12);
   overflow: hidden;
@@ -203,14 +271,14 @@ main .scroll-section {
 .name-card > p,
 .contact-card > h2 {
   border-radius: 10px 10px 0 0;
-  background-color: #be4d40;
-  color: white;
+  background-color: #c3493b;
+  color: #ffffff;
 }
 
 .name-card::after,
 .contact-card .contact-send {
   border-radius: 0 0 10px 10px;
-  background-color: #be4d40;
+  background-color: #c3493b;
 }
 
 @media (max-width: 767px) {
@@ -387,7 +455,7 @@ main .scroll-section {
   min-width: 0;
   display: grid;
   align-content: center;
-  background: #171514;
+  background: #000;
 }
 
 #player-container video {
@@ -416,7 +484,7 @@ main .scroll-section {
   border: 0;
   border-radius: 999px;
   background: #c3493b;
-  color: white;
+  color: #ffffff;
 }
 
 #skip-intro::before {
@@ -519,7 +587,7 @@ main .scroll-section {
 }
 #portfolio {
   padding-block: clamp(68px, 8vw, 112px);
-  background: white;
+  background: #ffffff;
   align-items: start;
   scroll-margin-top: 72px;
 }
@@ -531,7 +599,7 @@ main .scroll-section {
   margin-bottom: 12px;
   font: 500 clamp(38px, 8vw, 102px)/1 "Montserrat", sans-serif;
   letter-spacing: -0.045em;
-  color: #fa705e;
+  color: #f27464;
 }
 
 .portfolio-flowers {
@@ -586,6 +654,306 @@ main .scroll-section {
     margin-top: 80px;
   }
 }
+#about {
+  padding-block: clamp(48px, 7vw, 96px);
+  background: #faf8f5;
+}
+
+.about-inner {
+  --stem-end: clamp(78px, 21%, 110px);
+  --resume-gap: 6px;
+  width: 100%;
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+.about-heading {
+  margin-bottom: 42px;
+  text-align: right;
+}
+
+.about-heading p,
+.career-start {
+  font-weight: 600;
+}
+
+.about-heading h2 {
+  color: #f27464;
+  font: 500 clamp(40px, 7vw, 88px)/1 "Montserrat", sans-serif;
+  letter-spacing: -0.055em;
+}
+
+.career-journey {
+  position: relative;
+  display: grid;
+  grid-template-rows: repeat(4, 1fr);
+}
+
+.career-stem {
+  position: absolute;
+  top: 0;
+  left: 4%;
+  width: calc(var(--stem-end) - 4%);
+  height: calc(100% + var(--resume-gap));
+  overflow: visible;
+  clip-path: inset(0 -100%);
+}
+
+.career-mobile-art {
+  display: contents;
+}
+
+.career-stem-mobile {
+  display: none;
+}
+
+.career-start {
+  position: absolute;
+  left: 4%;
+  top: 0.8%;
+  z-index: 1;
+  font-size: clamp(14px, 2vw, 21px);
+  transform: translateY(-100%);
+}
+
+.career-start img {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 68px;
+  transform: translate(-50%, 50%);
+}
+
+.career-start span {
+  display: block;
+  padding: 8px 16px 8px 30px;
+}
+
+.career-step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 30px 0 16px 32%;
+}
+
+.career-bloom {
+  position: absolute;
+  left: 14%;
+  top: 43%;
+  width: 13%;
+  transform: translate(-50%, -50%);
+}
+
+.career-flower {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.career-leaf {
+  position: absolute;
+  left: 44%;
+  bottom: 28%;
+  width: 105%;
+  max-width: none;
+}
+
+.career-hansoll .career-leaf {
+  left: auto;
+  right: 43%;
+  bottom: 0;
+}
+
+.career-fanshawe .career-bloom {
+  left: 23.5%;
+  top: 26%;
+}
+
+.career-fanshawe .career-leaf {
+  left: auto;
+  right: 34%;
+  top: 40%;
+  bottom: auto;
+}
+
+.career-start span,
+.career-card {
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 3px 9px rgba(58, 47, 37, 0.12);
+}
+
+.career-card {
+  max-width: 100%;
+  padding: clamp(14px, 2vw, 24px);
+  font-size: clamp(14px, 1.6vw, 17px);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.career-card h3 {
+  margin-bottom: 4px;
+  font-size: clamp(18px, 2.5vw, 26px);
+  line-height: 1.2;
+}
+
+.career-date {
+  margin-block: 7px 2px;
+}
+
+.career-caption {
+  font: 600 clamp(19px, 2.6vw, 29px)/1.25 "Dancing Script", cursive;
+}
+
+.career-resume-wrap {
+  position: relative;
+  left: var(--stem-end);
+  width: -moz-fit-content;
+  width: fit-content;
+  max-width: min(100%, 2 * var(--stem-end));
+  margin-top: var(--resume-gap);
+  transform: translateX(-50%);
+}
+
+.career-resume {
+  display: block;
+  position: relative;
+  max-width: 100%;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 99px;
+  background: #f27464;
+  color: #ffffff;
+  font: inherit;
+  font-size: clamp(14px, 2vw, 16px);
+  font-weight: 600;
+  transition: transform 0.4s ease;
+}
+
+.resume-flower {
+  position: absolute;
+  width: 29px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+.resume-flower-coral {
+  left: -12px;
+  bottom: -8px;
+}
+
+.resume-flower-yellow {
+  left: 6px;
+  bottom: -12px;
+  width: 22px;
+}
+
+.resume-flower-orange {
+  top: -11px;
+  right: -8px;
+}
+
+@media (hover: hover) {
+  .flower-button-wrap:hover .career-resume {
+    transform: translateY(-10px);
+  }
+  .flower-button-wrap:hover .resume-flower {
+    opacity: 1;
+  }
+}
+.career-resume:focus-visible .resume-flower {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .career-resume,
+  .resume-flower {
+    transition: none;
+  }
+  .flower-button-wrap:hover .career-resume {
+    transform: none;
+  }
+}
+@media (width < 640px) {
+  .career-stem,
+  .career-bloom {
+    display: none;
+  }
+  .career-mobile-art {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: var(--stem-end);
+    height: calc(100% + var(--resume-gap));
+    aspect-ratio: 99/1090;
+    transform: translateX(-59.74%);
+    pointer-events: none;
+  }
+  .career-stem-mobile {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  .career-start {
+    left: 9.09%;
+    top: 0;
+    width: -moz-max-content;
+    width: max-content;
+  }
+  .career-journey {
+    grid-template-rows: repeat(4, auto);
+  }
+  .career-step {
+    gap: 10px;
+    padding: 18px 0 18px calc(var(--stem-end) + 64px);
+  }
+  .career-card {
+    padding: 12px;
+  }
+}
+@media (width < 400px) {
+  .career-stem-mobile g:nth-of-type(2) .career-mobile-leaf {
+    transform: rotate(-40deg);
+  }
+}
+@media (min-width: 640px) {
+  .about-inner {
+    --stem-end: 74%;
+    --resume-gap: 31px;
+  }
+  .career-start img {
+    width: 88px;
+  }
+  .career-start span {
+    padding-left: 42px;
+  }
+  .career-resume {
+    padding: 12px 17px;
+    font-size: clamp(17px, 2vw + 3px, 19px);
+  }
+  .career-bloom {
+    left: 32.5%;
+    width: 16%;
+  }
+  .career-step {
+    min-height: 215px;
+    padding-left: 55%;
+  }
+  .career-hansoll {
+    padding-left: 45%;
+  }
+  .career-fanshawe {
+    padding: 12px 56% 0 3%;
+  }
+  .career-fanshawe .career-bloom {
+    left: 61%;
+  }
+}
 #contact {
   padding-top: 48px;
   padding-bottom: 48px;
@@ -617,7 +985,7 @@ main .scroll-section {
 .contact-fields textarea {
   width: 100%;
   padding: 9px 16px;
-  border: 1px solid #ed695a;
+  border: 1px solid #f27464;
   border-radius: 16px;
   background: white;
   color: inherit;
@@ -627,8 +995,7 @@ main .scroll-section {
 
 .contact-fields input:focus,
 .contact-fields textarea:focus {
-  outline: 2px solid #a13f34;
-  outline-offset: 2px;
+  outline: 2px solid #c3493b;
 }
 
 .contact-send {
@@ -636,7 +1003,7 @@ main .scroll-section {
   width: 100%;
   min-height: 44px;
   border: 0;
-  color: white;
+  color: #ffffff;
   font: inherit;
   font-weight: 600;
 }
