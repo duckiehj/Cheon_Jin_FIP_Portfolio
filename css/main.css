@@ -417,7 +417,7 @@ main .scroll-section {
 
 .name-card > p {
   padding: 14px 18px;
-  font-size: clamp(28px, 5vw, 46px);
+  font-size: clamp(24px, 4vw, 40px);
   font-family: "Dancing Script", cursive;
   font-weight: 600;
 }
@@ -443,11 +443,11 @@ main .scroll-section {
 }
 
 .card-name {
-  font: 600 clamp(28px, 6vw, 55px)/1.12 "Dancing Script", cursive;
+  font: 600 clamp(24px, 5vw, 48px)/1.05 "Dancing Script", cursive;
 }
 
 .card-role {
-  font-size: clamp(14px, 2vw, 18px);
+  font-size: clamp(12px, 2vw, 16px);
 }
 
 #player-container {
@@ -566,14 +566,14 @@ main .scroll-section {
     padding: 9px;
   }
   .name-card > p {
-    font-size: clamp(24px, 4vw, 40px);
+    font-size: clamp(28px, 5vw, 46px);
   }
   .card-name {
-    font-size: clamp(24px, 5vw, 48px);
-    line-height: 1.05;
+    font-size: clamp(28px, 6vw, 55px);
+    line-height: 1.12;
   }
   .card-role {
-    font-size: clamp(12px, 2vw, 16px);
+    font-size: clamp(14px, 2vw, 18px);
   }
   .flower-left-back {
     left: 5%;
@@ -600,9 +600,9 @@ main .scroll-section {
   width: -moz-fit-content;
   width: fit-content;
   margin-bottom: 12px;
-  font: 500 clamp(38px, 8vw, 102px)/1 "Montserrat", sans-serif;
+  font: 500 clamp(38px, 8vw, 102px)/1 "Plus Jakarta Sans", sans-serif;
   letter-spacing: -0.045em;
-  color: #fa705e;
+  color: #f27464;
 }
 
 .portfolio-flowers {
@@ -634,19 +634,13 @@ main .scroll-section {
 
 a.portfolio-card:hover h3,
 a.portfolio-card:focus-visible h3 {
-  color: #a44336;
+  color: #c3493b;
 }
 
 .portfolio-thumb {
   aspect-ratio: 16/9;
   border-radius: 8px;
   background: #eee6e2;
-}
-
-.portfolio-card {
-  display: block;
-  color: inherit;
-  text-decoration: none;
 }
 
 .portfolio-card h3 {
@@ -664,7 +658,7 @@ a.portfolio-card:focus-visible h3 {
   margin-bottom: 8px;
   font-size: 14px;
   font-weight: 700;
-  color: #a44336;
+  color: #c3493b;
 }
 
 .portfolio-card + .portfolio-card {
@@ -1019,7 +1013,7 @@ a.portfolio-card:focus-visible h3 {
   padding: 9px 16px;
   border: 1px solid #f27464;
   border-radius: 16px;
-  background: white;
+  background: #ffffff;
   color: inherit;
   font: inherit;
   font-size: 16px;
