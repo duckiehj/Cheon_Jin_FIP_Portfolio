@@ -1,0 +1,217 @@
+@use "../abstracts" as *;
+
+.case-study {
+  padding-block: 24px 64px;
+
+  > .grid-con {
+    max-width: 1000px;
+    margin-bottom: clamp(40px, 6vw, 72px);
+  }
+
+  h1,
+  h2,
+  h3 {
+    line-height: 1.18;
+  }
+
+  .case-title {
+    margin: 0;
+    font:
+      600 26px/1.1 "Montserrat",
+      sans-serif;
+    letter-spacing: -0.04em;
+  }
+
+  h3 {
+    margin-bottom: 16px;
+    font-size: clamp(24px, 4vw, 38px);
+  }
+
+  p,
+  li {
+    max-width: 72ch;
+    line-height: 1.65;
+  }
+
+  > .case-banner {
+    max-width: none;
+    margin-bottom: 24px;
+  }
+
+  .case-hero-placeholder {
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+    aspect-ratio: 2 / 1;
+    background: #eee6e2;
+    border-radius: 12px;
+  }
+
+  .project-category {
+    margin-block: 8px 24px;
+  }
+
+  .project-info {
+    display: grid;
+    gap: 12px;
+    margin-top: 24px;
+    padding: 20px;
+    box-shadow: $card-shadow;
+    border-radius: 12px;
+    background: white;
+  }
+
+  .project-info h4 {
+    margin-bottom: 4px;
+    color: #a44336;
+  }
+
+  .solution-video {
+    display: grid;
+    gap: 16px;
+    margin-top: 32px;
+  }
+  .solution-video h4 {
+    margin-bottom: 8px;
+    font-size: 22px;
+  }
+
+  video {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    background: $body-text-color;
+    border-radius: 12px;
+  }
+
+  .back-to-portfolio-wrap {
+    width: fit-content;
+    margin: 24px auto 0;
+  }
+  .back-to-portfolio {
+    text-decoration: none;
+  }
+
+  .carousel {
+    max-width: 640px;
+    margin: 24px auto 0;
+  }
+
+  .retro-frame {
+    padding: 8px;
+    box-shadow: $card-shadow;
+    border-radius: 14px;
+    background: white;
+  }
+
+  .carousel-viewport {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+  }
+
+  .carousel-slide {
+    position: relative;
+    flex: 0 0 100%;
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+    scroll-snap-align: start;
+    scroll-margin-top: 100px;
+  }
+
+  .carousel-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .carousel-prev,
+  .carousel-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid #f7d8d2;
+    border-radius: 50%;
+    background: white;
+    color: #a44336;
+    font-size: 28px;
+    line-height: 1;
+    text-decoration: none;
+  }
+
+  .carousel-prev {
+    left: 8px;
+  }
+  .carousel-next {
+    right: 8px;
+  }
+
+  .carousel-navigation {
+    display: flex;
+    justify-content: center;
+    padding-top: 4px;
+  }
+
+  .carousel-navigation a {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+  }
+
+  .carousel-navigation a::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border: 1px solid $primary-color;
+    border-radius: 50%;
+  }
+  .carousel-navigation a[aria-current="true"]::before {
+    background: $primary-color;
+  }
+
+  @media (min-width: 768px) {
+    .case-intro > .col-span-full {
+      display: grid;
+      grid-template-columns: 3fr 2fr;
+      column-gap: 40px;
+      align-items: start;
+    }
+
+    .case-hero-placeholder {
+      aspect-ratio: 1200 / 340;
+    }
+    .case-title,
+    .project-category {
+      grid-column: 1 / -1;
+    }
+    .case-title {
+      font-size: 38px;
+    }
+    .project-info {
+      margin-top: 0;
+    }
+    .solution-video {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 32px;
+      align-items: start;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .case-title {
+      font-size: 54px;
+    }
+  }
+}
