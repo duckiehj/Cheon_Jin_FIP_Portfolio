@@ -20,32 +20,80 @@
       Hee Jin Cheon Case study - Squeezit Rebranding
     </h1>
 
-    <header class="grid-con center-grid-con">
-      <div class="col-span-2" id="logo-con">
-        <img
-          src="images/logo_main_coral.svg"
-          id="logo"
-          alt="Hee Jin Cheon Logo with flower"
-        />
-      </div>
+    <header class="site-header">
+      <div class="grid-con center-grid-con">
+        <div class="col-span-2 m-col-span-3 l-col-span-2" id="logo-con">
+          <a href="index.html">
+            <img
+              src="images/logo_main_coral.svg"
+              id="logo"
+              alt="Hee Jin Cheon Logo with flower"
+            />
+          </a>
+        </div>
 
-      <nav id="main-nav" class="col-span-full l-col-start-5 l-col-end-12">
-        <h2>Main Navigation</h2>
-      </nav>
+        <nav
+          id="main-nav"
+          class="col-span-2 m-col-start-4 m-col-end-13 l-col-start-5 l-col-end-13"
+        >
+          <h2 class="visually-hidden">Main Navigation</h2>
+          <input
+            type="checkbox"
+            id="menu-toggle"
+            aria-label="Navigation menu"
+          />
+          <label for="menu-toggle" class="burger-icon">
+            <span class="burger-lines"></span>
+          </label>
+
+          <ul id="burger-menu">
+            <li><a class="nav-link" href="index.html#hero-section">HOME</a></li>
+            <li>
+              <a class="nav-link" href="index.html#portfolio">PORTFOLIO</a>
+            </li>
+            <li><a class="nav-link" href="index.html#about">ABOUT ME</a></li>
+            <li><a class="nav-link" href="index.html#contact">CONTACT</a></li>
+
+            <li class="nav-icons-mini">
+              <a href="#"
+                ><img src="images/icon-instagram.svg" alt="Instagram"
+              /></a>
+              <a href="#"
+                ><img src="images/icon-linkedin.svg" alt="LinkedIn"
+              /></a>
+              <a href="#"><img src="images/icon-github.svg" alt="GitHub" /></a>
+            </li>
+
+            <li class="nav-qrcode">
+              <img src="images/icon_login.svg" alt="QR code" />
+            </li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <main>
-      <section class="grid-con">
+    <main class="case-study">
+      <div class="case-banner grid-con" aria-hidden="true">
+        <div class="case-hero-placeholder col-span-full"></div>
+      </div>
+      <section class="case-intro grid-con">
         <div class="col-span-full">
-          <p>Hero Image</p>
-          <h2>Squeezit Rebranding</h2>
+          <h2 class="case-title">Squeezit Rebranding</h2>
+          <p class="project-category">Branding · Web · Motion</p>
+
+          <div class="project-overview">
+            <h3>Overview</h3>
+            <p>
+              This project rebrands the discontinued 90s juice brand "Squeezit"
+              for today's consumers. I handled everything from planning and
+              branding to web coding, creating a new logo, a sustainable label
+              free bottle, a promotional website, and a brand story video based
+              on three traits: Delightful, Playful, and Boosting.
+            </p>
+          </div>
 
           <section class="project-info">
             <h3 class="visually-hidden">Project Information</h3>
-            <div>
-              <h4>Category:</h4>
-              <p>Branding, Web &amp; Motion Design</p>
-            </div>
             <div>
               <h4>Client:</h4>
               <p>Individual School Project</p>
@@ -71,17 +119,6 @@
               </p>
             </div>
           </section>
-
-          <div class="project-overview">
-            <h3>Overview</h3>
-            <p>
-              This project rebrands the discontinued 90s juice brand "Squeezit"
-              for today's consumers. I handled everything from planning and
-              branding to web coding, creating a new logo, a sustainable label
-              free bottle, a promotional website, and a brand story video based
-              on three traits: Delightful, Playful, and Boosting.
-            </p>
-          </div>
         </div>
       </section>
 
@@ -125,7 +162,81 @@
             the bottle using washable ink that easily washes off during the
             recycling process, reducing waste and making sorting simple.
           </p>
-          <!-- Process Image Slider -->
+          <div class="carousel">
+            <div class="retro-frame">
+              <ol
+                class="carousel-viewport"
+                aria-label="Creative process images"
+              >
+                <li class="carousel-slide" id="process-1">
+                  <img
+                    src="images/squeezit/brand_delightful.jpg"
+                    alt="Delightful brand reference: a girl enjoying watermelon"
+                  />
+                  <a
+                    class="carousel-prev"
+                    href="#process-3"
+                    aria-label="Previous image"
+                    >‹</a
+                  >
+                  <a
+                    class="carousel-next"
+                    href="#process-2"
+                    aria-label="Next image"
+                    >›</a
+                  >
+                </li>
+                <li class="carousel-slide" id="process-2">
+                  <img
+                    src="images/squeezit/brand_playful.jpg"
+                    alt="Playful brand reference: flexible pink material bending"
+                  />
+                  <a
+                    class="carousel-prev"
+                    href="#process-1"
+                    aria-label="Previous image"
+                    >‹</a
+                  >
+                  <a
+                    class="carousel-next"
+                    href="#process-3"
+                    aria-label="Next image"
+                    >›</a
+                  >
+                </li>
+                <li class="carousel-slide" id="process-3">
+                  <img
+                    src="images/squeezit/brand_boosting.jpg"
+                    alt="Boosting brand reference: two people running and smiling"
+                  />
+                  <a
+                    class="carousel-prev"
+                    href="#process-2"
+                    aria-label="Previous image"
+                    >‹</a
+                  >
+                  <a
+                    class="carousel-next"
+                    href="#process-1"
+                    aria-label="Next image"
+                    >›</a
+                  >
+                </li>
+              </ol>
+            </div>
+            <nav
+              class="carousel-navigation"
+              aria-label="Creative process images navigation"
+            >
+              <a
+                href="#process-1"
+                aria-label="Go to image 1"
+                aria-current="true"
+              ></a>
+              <a href="#process-2" aria-label="Go to image 2"></a>
+              <a href="#process-3" aria-label="Go to image 3"></a>
+            </nav>
+          </div>
         </div>
       </section>
 
@@ -138,23 +249,85 @@
             capture the playful squeezing action. On the website, using only
             bright colors could look too light, so I balanced the layout with
             clean white space, soft gradient backgrounds, rounded fonts, and
-            flexible frames. I also created a kitschy, delightful brand story
-            video where a tired character goes through a tough journey, drinks
-            Squeezit, and bursts with joy.
+            flexible frames.
           </p>
 
-          <!-- Solution Image Slider-->
+          <div class="carousel">
+            <div class="retro-frame">
+              <ol class="carousel-viewport" aria-label="Final solution images">
+                <li class="carousel-slide" id="solution-1">
+                  <img
+                    src="images/squeezit/squeezit_logo.svg"
+                    alt="Final Squeezit logo"
+                  />
+                  <a
+                    class="carousel-prev"
+                    href="#solution-2"
+                    aria-label="Previous image"
+                    >‹</a
+                  >
+                  <a
+                    class="carousel-next"
+                    href="#solution-2"
+                    aria-label="Next image"
+                    >›</a
+                  >
+                </li>
+                <li class="carousel-slide" id="solution-2">
+                  <img
+                    src="images/squeezit/pro_bottle_800.png"
+                    alt="Squeezit bottle design"
+                  />
+                  <a
+                    class="carousel-prev"
+                    href="#solution-1"
+                    aria-label="Previous image"
+                    >‹</a
+                  >
+                  <a
+                    class="carousel-next"
+                    href="#solution-1"
+                    aria-label="Next image"
+                    >›</a
+                  >
+                </li>
+              </ol>
+            </div>
+            <nav
+              class="carousel-navigation"
+              aria-label="Final solution images navigation"
+            >
+              <a
+                href="#solution-1"
+                aria-label="Go to image 1"
+                aria-current="true"
+              ></a>
+              <a href="#solution-2" aria-label="Go to image 2"></a>
+            </nav>
+          </div>
 
           <div class="solution-video">
-            <h4>Brand Story Video</h4>
-          </div>
-          <div class="solution-link">
-            <h4>Site Link</h4>
+            <div>
+              <h4>Brand Story</h4>
+              <p>
+                I also created a kitschy, delightful brand story video where a
+                tired character goes through a tough journey, drinks Squeezit,
+                and bursts with joy.
+              </p>
+            </div>
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              poster="images/squeezit/video_brand.png"
+            >
+              <source src="video/video_brand.mp4" type="video/mp4" />
+            </video>
           </div>
         </div>
       </section>
 
-      <section id="reflection" class="grid-con">
+      <section id="reflection" class="scroll-section grid-con">
         <div class="col-span-full">
           <h3>Reflection</h3>
           <p>
@@ -165,14 +338,52 @@
             for a polished look, and how to merge fun user interaction with
             sustainable packaging design.
           </p>
+          <div class="flower-button-wrap back-to-portfolio-wrap">
+            <a
+              class="career-resume back-to-portfolio"
+              href="index.html#portfolio"
+            >
+              ← Back to Portfolio
+              <img
+                class="resume-flower resume-flower-coral"
+                src="images/career-flower-coral.svg"
+                alt=""
+              />
+              <img
+                class="resume-flower resume-flower-yellow"
+                src="images/career-flower-yellow.svg"
+                alt=""
+              />
+              <img
+                class="resume-flower resume-flower-orange"
+                src="images/career-flower-orange.svg"
+                alt=""
+              />
+            </a>
+          </div>
         </div>
       </section>
     </main>
 
-    <footer class="grid-con center-grid-con">
-      <p class="col-span-full">
+    <footer class="site-footer grid-con">
+      <a
+        class="footer-logo col-span-full m-col-span-3"
+        href="index.html#hero-section"
+      >
+        <img src="images/logo_white.svg" alt="Hee Jin Cheon home" />
+      </a>
+      <nav class="footer-nav col-span-full m-col-span-9" aria-label="Footer">
+        <ul>
+          <li><a href="index.html#hero-section">Home</a></li>
+          <li><a href="index.html#portfolio">Portfolio</a></li>
+          <li><a href="index.html#about">About Me</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="footer-copyright col-span-full">
         &copy; 2026 - Hee Jin Cheon Portfolio. All Rights Reserved.
       </p>
     </footer>
+    <script src="js/main.js"></script>
   </body>
 </html>
