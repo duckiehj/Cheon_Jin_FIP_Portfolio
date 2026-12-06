@@ -263,7 +263,7 @@ main .scroll-section {
 }
 .card-frame {
   background: #ffffff;
-  border: 9px solid #ffffff;
+  border: 7px solid #ffffff;
   border-radius: 12px;
   box-shadow: 0 3px 9px rgba(58, 47, 37, 0.12);
   overflow: hidden;
@@ -282,9 +282,9 @@ main .scroll-section {
   background-color: #c3493b;
 }
 
-@media (max-width: 767px) {
+@media (min-width: 768px) {
   .card-frame {
-    border-width: 7px;
+    border-width: 9px;
   }
 }
 #hero-section {
@@ -520,15 +520,12 @@ main .scroll-section {
   padding: 0;
   background: transparent;
   cursor: pointer;
+  z-index: 2;
 }
 
 .card-start:focus-visible {
   outline: 3px solid #2c2623;
   outline-offset: -4px;
-}
-
-.card-start {
-  z-index: 2;
 }
 
 .name-card:first-child {
@@ -1088,7 +1085,7 @@ a.portfolio-card:focus-visible h3 {
 }
 .case-study .case-title {
   margin: 0;
-  font: 600 26px/1.1 "Montserrat", sans-serif;
+  font: 600 26px/1.1 "Plus Jakarta Sans", sans-serif, sans-serif;
   letter-spacing: -0.04em;
 }
 .case-study h3 {
