@@ -2,7 +2,7 @@
 
 .card-frame {
   background: $white-color;
-  border: 9px solid $white-color;
+  border: 7px solid $white-color;
   border-radius: 12px;
   box-shadow: $card-shadow;
   overflow: hidden;
@@ -21,8 +21,8 @@
   background-color: $primary-dark;
 }
 
-@media (max-width: 767px) {
+@media (min-width: 768px) {
   .card-frame {
-    border-width: 7px;
+    border-width: 9px;
   }
 }
