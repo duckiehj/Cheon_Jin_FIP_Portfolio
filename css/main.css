@@ -1085,7 +1085,7 @@ a.portfolio-card:focus-visible h3 {
 }
 .case-study .case-title {
   margin: 0;
-  font: 600 26px/1.1 "Plus Jakarta Sans", sans-serif, sans-serif;
+  font: 600 26px/1.1 "Plus Jakarta Sans", sans-serif;
   letter-spacing: -0.04em;
 }
 .case-study h3 {
@@ -1101,13 +1101,41 @@ a.portfolio-card:focus-visible h3 {
   max-width: none;
   margin-bottom: 24px;
 }
-.case-study .case-hero-placeholder {
+.case-study .case-hero {
+  position: relative;
   width: 100%;
   max-width: 1200px;
   margin-inline: auto;
   aspect-ratio: 2/1;
-  background: #eee6e2;
+  background: #faf8f5;
   border-radius: 12px;
+  overflow: hidden;
+}
+.case-study .case-hero img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.case-study .case-tagline {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: 16px;
+  max-width: none;
+  text-align: center;
+  color: #ffffff;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: clamp(24px, 5vw, 56px);
+  line-height: 1.1;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+}
+.case-study .theme-squeezit .case-tagline {
+  font-family: "Quicksand", sans-serif;
 }
 .case-study .project-category {
   margin-block: 8px 24px;
@@ -1119,11 +1147,24 @@ a.portfolio-card:focus-visible h3 {
   padding: 20px;
   box-shadow: 0 3px 9px rgba(58, 47, 37, 0.12);
   border-radius: 12px;
-  background: white;
+  background: #ffffff;
 }
 .case-study .project-info h4 {
   margin-bottom: 4px;
-  color: #a44336;
+  color: #c3493b;
+}
+.case-study .tool-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.case-study .tool-icons img {
+  display: block;
+  width: 28px;
+  height: 28px;
 }
 .case-study .solution-video {
   display: grid;
@@ -1139,8 +1180,27 @@ a.portfolio-card:focus-visible h3 {
   width: 100%;
   min-width: 0;
   height: auto;
+  aspect-ratio: 16/9;
+  -o-object-fit: cover;
+     object-fit: cover;
   background: #2c2623;
   border-radius: 12px;
+}
+.case-study .solution-link {
+  margin-top: 24px;
+}
+.case-study .solution-link a {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 99px;
+  background: #f27464;
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.25s ease;
+}
+.case-study .solution-link a:hover, .case-study .solution-link a:focus-visible {
+  background: #c3493b;
 }
 .case-study .back-to-portfolio-wrap {
   width: -moz-fit-content;
@@ -1158,7 +1218,7 @@ a.portfolio-card:focus-visible h3 {
   padding: 8px;
   box-shadow: 0 3px 9px rgba(58, 47, 37, 0.12);
   border-radius: 14px;
-  background: white;
+  background: #ffffff;
 }
 .case-study .carousel-viewport {
   display: flex;
@@ -1196,8 +1256,8 @@ a.portfolio-card:focus-visible h3 {
   height: 44px;
   border: 1px solid #f7d8d2;
   border-radius: 50%;
-  background: white;
-  color: #a44336;
+  background: #ffffff;
+  color: #c3493b;
   font-size: 28px;
   line-height: 1;
   text-decoration: none;
@@ -1237,7 +1297,7 @@ a.portfolio-card:focus-visible h3 {
          column-gap: 40px;
     align-items: start;
   }
-  .case-study .case-hero-placeholder {
+  .case-study .case-hero {
     aspect-ratio: 1200/340;
   }
   .case-study .case-title,
@@ -1245,7 +1305,7 @@ a.portfolio-card:focus-visible h3 {
     grid-column: 1/-1;
   }
   .case-study .case-title {
-    font-size: 38px;
+    font-size: 54px;
   }
   .case-study .project-info {
     margin-top: 0;
@@ -1254,10 +1314,5 @@ a.portfolio-card:focus-visible h3 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 32px;
     align-items: start;
-  }
-}
-@media (min-width: 1200px) {
-  .case-study .case-title {
-    font-size: 54px;
   }
 }/*# sourceMappingURL=main.css.map */

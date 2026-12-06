@@ -195,4 +195,10 @@
     window.addEventListener("resize", updateCurrentDot);
     updateCurrentDot();
   }
+
+  // Case Study Video Player
+  const casePlayer = document.querySelector("#case-player");
+  if (casePlayer && window.Plyr) {
+    new Plyr("#case-player");
+  }
 })();
