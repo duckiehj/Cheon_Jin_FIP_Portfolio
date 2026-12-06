@@ -174,4 +174,25 @@
     form.addEventListener("submit", pauseContactSubmit);
     form.querySelector(".contact-send").disabled = false;
   }
+
+  // Case Study Page Carousel
+  for (const gallery of document.querySelectorAll(".case-study .carousel")) {
+    const viewport = gallery.querySelector(".carousel-viewport");
+    const dots = gallery.querySelectorAll(".carousel-navigation a");
+
+    function updateCurrentDot() {
+      const index = Math.round(viewport.scrollLeft / viewport.clientWidth);
+      dots.forEach((dot, number) => {
+        if (number === index) {
+          dot.setAttribute("aria-current", "true");
+        } else {
+          dot.removeAttribute("aria-current");
+        }
+      });
+    }
+
+    viewport.addEventListener("scroll", updateCurrentDot);
+    window.addEventListener("resize", updateCurrentDot);
+    updateCurrentDot();
+  }
 })();

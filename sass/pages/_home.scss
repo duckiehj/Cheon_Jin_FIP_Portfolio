@@ -231,15 +231,12 @@ $peel-size: 58px;
   padding: 0;
   background: transparent;
   cursor: pointer;
+  z-index: 2;
 }
 
 .card-start:focus-visible {
   outline: 3px solid $body-text-color;
   outline-offset: -4px;
-}
-
-.card-start {
-  z-index: 2;
 }
 
 .name-card:first-child {
