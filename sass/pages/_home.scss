@@ -1,6 +1,6 @@
 @use "../abstracts" as *;
 
-$peel-size: 58px;
+$peel-size: 72px;
 
 #hero-section {
   background: $bg-color;
@@ -133,19 +133,22 @@ $peel-size: 58px;
 
 .name-card > p {
   padding: 14px 18px;
-  font-size: clamp(24px, 4vw, 40px);
+  font-size: clamp(35px, 6vw, 58px);
   font-family: $font-script;
   font-weight: 600;
 }
 
 .name-card .card-greeting {
+  display: inline-block;
   font: inherit;
   font-size: 110%;
   line-height: 0;
+  transform: rotate(-20deg);
+  margin-right: 6px;
 }
 
 .name-card span {
-  font: 500 65% $font-primary;
+  font: 500 70% $font-primary;
 }
 
 .card-copy {
@@ -159,11 +162,11 @@ $peel-size: 58px;
 }
 
 .card-name {
-  font: 600 clamp(24px, 5vw, 48px)/1.05 $font-script;
+  font: 600 clamp(38px, 6.5vw, 62px)/1.1 $font-script;
 }
 
 .card-role {
-  font-size: clamp(12px, 2vw, 16px);
+  font-size: clamp(15px, 3vw, 20px);
 }
 
 #player-container {
@@ -319,8 +322,8 @@ $peel-size: 58px;
 .portfolio-title {
   position: relative;
   width: fit-content;
-  margin-bottom: 12px;
-  font: 500 clamp(38px, 8vw, 102px)/1 $font-primary;
+  margin-bottom: 0;
+  font: 500 clamp(49px, 10vw, 133px)/1 $font-primary;
   letter-spacing: -0.045em;
   color: $primary-color;
 }
@@ -388,6 +391,10 @@ a.portfolio-card:focus-visible h3 {
 @media (min-width: 768px) {
   #portfolio {
     padding-bottom: 136px;
+  }
+
+  .portfolio-title {
+    font-size: clamp(38px, 8vw, 102px);
   }
 
   #portfolio .portfolio-card {
