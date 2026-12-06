@@ -216,6 +216,7 @@ main .scroll-section {
 .footer-nav ul {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 0 20px;
   margin: 0;
   padding: 0;
@@ -417,19 +418,22 @@ main .scroll-section {
 
 .name-card > p {
   padding: 14px 18px;
-  font-size: clamp(24px, 4vw, 40px);
+  font-size: clamp(35px, 6vw, 58px);
   font-family: "Dancing Script", cursive;
   font-weight: 600;
 }
 
 .name-card .card-greeting {
+  display: inline-block;
   font: inherit;
   font-size: 110%;
   line-height: 0;
+  transform: rotate(-20deg);
+  margin-right: 6px;
 }
 
 .name-card span {
-  font: 500 65% "Plus Jakarta Sans", sans-serif;
+  font: 500 70% "Plus Jakarta Sans", sans-serif;
 }
 
 .card-copy {
@@ -443,11 +447,11 @@ main .scroll-section {
 }
 
 .card-name {
-  font: 600 clamp(24px, 5vw, 48px)/1.05 "Dancing Script", cursive;
+  font: 600 clamp(38px, 6.5vw, 62px)/1.1 "Dancing Script", cursive;
 }
 
 .card-role {
-  font-size: clamp(12px, 2vw, 16px);
+  font-size: clamp(15px, 3vw, 20px);
 }
 
 #player-container {
@@ -538,8 +542,8 @@ main .scroll-section {
   bottom: 0;
   z-index: 1;
   pointer-events: none;
-  width: 58px;
-  height: 58px;
+  width: 72px;
+  height: 72px;
   border-top-left-radius: inherit;
   background: linear-gradient(135deg, #dccfc4 0%, #f6efe8 32%, #eadfd5 50%);
   filter: drop-shadow(-1px -1px 1.5px rgba(68, 41, 32, 0.18));
@@ -549,7 +553,7 @@ main .scroll-section {
 }
 
 .name-card.is-folded {
-  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 58px), calc(100% - 58px) 100%, 0 100%);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 72px), calc(100% - 72px) 100%, 0 100%);
   transition-duration: 500ms;
 }
 
@@ -596,8 +600,8 @@ main .scroll-section {
   position: relative;
   width: -moz-fit-content;
   width: fit-content;
-  margin-bottom: 12px;
-  font: 500 clamp(38px, 8vw, 102px)/1 "Plus Jakarta Sans", sans-serif;
+  margin-bottom: 0;
+  font: 500 clamp(49px, 10vw, 133px)/1 "Plus Jakarta Sans", sans-serif;
   letter-spacing: -0.045em;
   color: #f27464;
 }
@@ -665,6 +669,9 @@ a.portfolio-card:focus-visible h3 {
 @media (min-width: 768px) {
   #portfolio {
     padding-bottom: 136px;
+  }
+  .portfolio-title {
+    font-size: clamp(38px, 8vw, 102px);
   }
   #portfolio .portfolio-card {
     margin-top: 0;
@@ -858,26 +865,26 @@ a.portfolio-card:focus-visible h3 {
 
 .resume-flower {
   position: absolute;
-  width: 29px;
+  width: 40px;
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.4s ease;
 }
 
 .resume-flower-coral {
-  left: -12px;
-  bottom: -8px;
+  left: -18px;
+  bottom: -12px;
 }
 
 .resume-flower-yellow {
-  left: 6px;
-  bottom: -12px;
-  width: 22px;
+  left: 8px;
+  bottom: -16px;
+  width: 30px;
 }
 
 .resume-flower-orange {
-  top: -11px;
-  right: -8px;
+  top: -16px;
+  right: -12px;
 }
 
 @media (hover: hover) {
@@ -977,13 +984,24 @@ a.portfolio-card:focus-visible h3 {
     left: 61%;
   }
 }
+@media (min-width: 768px) {
+  .about-heading p {
+    font-size: 22px;
+  }
+  .resume-flower {
+    width: 48px;
+  }
+  .resume-flower-yellow {
+    width: 36px;
+  }
+}
 #contact {
   padding-top: 48px;
   padding-bottom: 48px;
 }
 
 #contact-heading {
-  padding: 15px 12px;
+  padding: 28px 12px;
   font-size: 20px;
   font-weight: 600;
   line-height: 1.2;
