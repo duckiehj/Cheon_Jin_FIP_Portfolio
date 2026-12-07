@@ -485,7 +485,11 @@ $projectsResult = mysqli_query($connection, 'SELECT * FROM projects ORDER BY id 
           class="card-frame contact-card col-span-full m-col-start-4 m-col-end-10"
         >
           <h2 id="contact-heading">Nice to Meet You ! Let’s Talk</h2>
-          <form class="contact-form">
+          <form
+            class="contact-form"
+            action="includes/scripts/process_contact.php"
+            method="POST"
+          >
             <div class="contact-fields">
               <label
                 >Last Name
@@ -504,7 +508,7 @@ $projectsResult = mysqli_query($connection, 'SELECT * FROM projects ORDER BY id 
                 <textarea name="message" required rows="3"></textarea>
               </label>
             </div>
-            <button class="contact-send" type="submit" disabled>Send</button>
+            <button class="contact-send" type="submit">Send</button>
           </form>
         </div>
       </section>
