@@ -171,7 +171,6 @@
       event.preventDefault();
     }
 
-    form.addEventListener("submit", pauseContactSubmit);
     form.querySelector(".contact-send").disabled = false;
   }
 
