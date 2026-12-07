@@ -23,9 +23,17 @@ $categoriesResult = mysqli_query(
     $connection,
     'SELECT categories.name
      FROM categories
-     JOIN project_categories ON categories.id = project_categories.category_id
+     JOIN project_categories
+       ON categories.id = project_categories.category_id
      WHERE project_categories.project_id = ' . (int) $project['id'] . ';'
 );
+
+$categoryNames = [];
+while ($category = mysqli_fetch_assoc($categoriesResult)) {
+    $categoryNames[] = $category['name'];
+}
+
+$categoryDisplay = implode(' · ', $categoryNames);
 
 $toolsList = explode(',', $project['tools']);
 $processImages = explode(',', $project['process_images']);
