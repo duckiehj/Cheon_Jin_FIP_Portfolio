@@ -378,8 +378,8 @@ $projectsResult = mysqli_query($connection, 'SELECT * FROM projects ORDER BY id 
               <article class="career-card">
                 <h3>firstVIEWkorea</h3>
                 <p>Junior Fashion Trend Analyst</p>
-                <p class="career-date">2006.02–2006.10</p>
-                <p>Style Trend Analyst</p>
+                <p class="career-date">2006.01–2006.10 (10months)</p>
+                <p>Junior Fashion Trend Analyst</p>
               </article>
               <p class="career-caption">Gaining Hands-on Ground Experience</p>
             </div>
