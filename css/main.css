@@ -840,6 +840,7 @@ a.portfolio-card:focus-visible h3 {
 
 .career-date {
   margin-block: 7px 2px;
+  font-weight: 700;
 }
 
 .career-caption {
