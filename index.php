@@ -186,7 +186,7 @@ $projectsResult = mysqli_query($connection, 'SELECT * FROM projects ORDER BY id 
                 preload="metadata"
                 poster="images/placeholder.png"
               >
-                <source src="video/video.mp4" type="video/mp4" />
+                <source src="video/Cheon_Jin_FIP_Video.mp4" type="video/mp4" />
                 <p>Your browser does not support HTML5 Video.</p>
               </video>
             </div>
